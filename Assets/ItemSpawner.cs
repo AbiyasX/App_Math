@@ -38,7 +38,6 @@ public class ItemSpawner : MonoBehaviour
         spawnedItem.itemPosition = pos;
         spawnedItem.startZ = spawnZ;
 
-        // 🔥 LANE ASSIGNMENT GOES HERE
         int lane = Random.Range(-1, 2);
 
         spawnedItem.targetLaneX = lane * laneOffset;
